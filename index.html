@@ -12,8 +12,11 @@
         <h2>THE ATTENTION TRAP.</h2>
         <nav>
             <a href="#about">ABOUT</a>
+            <a href="#dataset">DATASET</a>
             <a href="#findings">FINDINGS</a>
             <a href="#analysis">ANALYSIS</a>
+            <a href="#methodology">METHOD</a>
+            <a href="#conclusion">CONCLUSION</a>
         </nav>
     </header>
 
@@ -39,6 +42,14 @@
             This project explores social media engagement
             using data analysis and visualisation.
         </p>
+    </section>
+
+
+    <section id="dataset" class="content-section upgrade-section">
+        <p class="section-label">02 / THE DATASET</p>
+        <h2>The Data Behind It.</h2>
+        <div class="stat-grid"><article class="stat-card"><strong>12,000</strong><span>ROWS</span><p>Social media post records</p></article><article class="stat-card"><strong>28</strong><span>COLUMNS</span><p>Post, content and engagement features</p></article><article class="stat-card"><strong>7</strong><span>VISUALISATIONS</span><p>Selected project charts</p></article></div>
+        <div class="dataset-details"><h3>WHAT THE DATA CONTAINS</h3><p>Post IDs and timestamps, platforms, locations, languages, text content, hashtags, mentions, topic categories, sentiment scores and labels, emotion types, toxicity scores, likes, shares, comments, impressions, engagement rates, brand and product information, campaign information and user engagement history.</p><p class="note">The main measurement investigated is <code>engagement_rate</code>.</p></div>
     </section>
 
     <!-- Findings Section -->
@@ -121,6 +132,24 @@
         </div>
     </section>
 
+
+    <section id="methodology" class="content-section upgrade-section">
+        <p class="section-label">05 / METHODOLOGY</p><h2>From Raw Data to Findings.</h2>
+        <p class="section-intro">The workflow used to explore, prepare and analyse the dataset.</p>
+        <div class="method-list">
+          <article><span>01</span><div><h3>LOAD & EXPLORE</h3><p>Loaded the CSV dataset in Google Colab and inspected rows, columns, structure and data types using Pandas.</p></div></article>
+          <article><span>02</span><div><h3>CLEAN THE DATA</h3><p>Checked missing information, duplicates and data types before analysis.</p></div></article>
+          <article><span>03</span><div><h3>GROUP & COMPARE</h3><p>Used grouping, sorting and summary statistics to compare engagement across platforms, emotions, topics and days.</p></div></article>
+          <article><span>04</span><div><h3>VISUALISE & INTERPRET</h3><p>Created charts with Matplotlib and Seaborn, then examined patterns and correlations.</p></div></article>
+        </div><div class="tools-strip"><span>TOOLS USED</span><strong>PYTHON</strong><strong>GOOGLE COLAB</strong><strong>PANDAS</strong><strong>MATPLOTLIB</strong><strong>SEABORN</strong></div>
+    </section>
+    <section id="conclusion" class="content-section upgrade-section">
+      <p class="section-label">06 / CONCLUSION</p><h2>What We Can Take Away.</h2>
+      <p>The analysis identified differences in median engagement across platform, emotion, topic and weekday categories. Facebook, Sad, Product and Tuesday ranked highest in their respective comparisons.</p>
+      <p>The measured correlations between likes, shares, comments and engagement rate were all very weak and positive. These results describe patterns in this dataset; they do not establish that any category or interaction causes higher engagement.</p>
+      <div class="dataset-details"><h3>READING THE RESULTS RESPONSIBLY</h3><p>These findings are based on the dataset and comparisons used in this project. They should not automatically be generalised to every social media platform, audience or time period. Correlation does not prove causation.</p></div>
+    </section>
+
     <!-- Footer -->
     <footer>
         <h2>THE ATTENTION TRAP.</h2>
@@ -128,6 +157,8 @@
         <p>© 2026 THE ATTENTION TRAP</p>
     </footer>
 
+    <dialog class="chart-modal"><button class="modal-close" type="button" aria-label="Close">×</button><img class="modal-image" alt=""><p class="modal-caption"></p></dialog>
+    <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
     <script src="script.js"></script>
 </body>
 </html>
