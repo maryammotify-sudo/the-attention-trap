@@ -37,3 +37,44 @@
     margin-top: 25px;
     line-height: 1.7;
 }
+
+/* Data Visualisation Gallery */
+
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.chart-card {
+    background-color: #101010;
+    border: 1px solid #333333;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.chart-card:hover {
+    border-color: #aaaaaa;
+    transform: translateY(-4px);
+}
+
+.chart-card h3 {
+    color: #d0d0d0;
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.chart-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .chart-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
