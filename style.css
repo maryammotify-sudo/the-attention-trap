@@ -274,3 +274,19 @@ nav a.active{border-bottom:1px solid #aaa;padding-bottom:5px}
 .chart-card img:focus-visible,.chart-filter:focus-visible,nav a:focus-visible,.back-to-top:focus-visible,.modal-close:focus-visible{outline:2px solid #eee;outline-offset:4px}
 .chart-card img{cursor:zoom-in}
 @media(prefers-reduced-motion:reduce){.count-up{transition:none}}
+
+/* VERSION 2.3 — black marble and restrained gold atmosphere */
+body{position:relative;isolation:isolate;background:#080808}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(5,5,5,.48),rgba(5,5,5,.58)),url("images/black-gold-marble.svg");background-position:center;background-size:cover;background-repeat:no-repeat;opacity:.78}
+header{background:rgba(8,8,8,.82);border-bottom-color:rgba(190,150,78,.22)}
+.content-section{border-top-color:rgba(190,150,78,.18)}
+.finding-card,.chart-card,.stat-card,.dataset-details,.correlation-box{background:rgba(12,12,12,.86);border-color:rgba(180,145,86,.24);backdrop-filter:blur(5px)}
+.finding-card:hover,.chart-card:hover{border-color:rgba(221,180,100,.68)}
+.explore-button{border-color:#9b7943}
+.explore-button:hover{background:#d2ad68;color:#080808;border-color:#d2ad68}
+.result{color:#dfc38d!important}
+.correlation-item strong,.stat-card strong{color:#e0c18a}
+.section-label,.subtitle{color:#b49a6b}
+.chart-filter:hover,.chart-filter.active{background:#c6a66b;border-color:#c6a66b;color:#080808}
+.chart-modal{background:#101010;border-color:#987848}
+@media(prefers-reduced-motion:reduce){body::before{background-attachment:scroll}}
