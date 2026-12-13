@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <radialGradient id="base"><stop offset="0" stop-color="#090909"/><stop offset=".72" stop-color="#111010"/><stop offset="1" stop-color="#030303"/></radialGradient>
+ <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#aaa6a5"/><stop offset=".28" stop-color="#454343"/><stop offset=".58" stop-color="#171616"/><stop offset=".82" stop-color="#777170"/><stop offset="1" stop-color="#242222"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5c3510"/><stop offset=".35" stop-color="#f4c45c"/><stop offset=".52" stop-color="#fff0b0"/><stop offset=".72" stop-color="#a66b20"/><stop offset="1" stop-color="#39200b"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".012 .035" numOctaves="3" seed="8"/><feDisplacementMap in="SourceGraphic" scale="28"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 .12 0"/></filter>
+</defs>
+<rect width="1600" height="1000" fill="url(#base)"/>
+<!-- Stone formations remain near the outer edges, leaving the centre calm and dark. -->
+<g opacity=".7" filter="url(#rough)" stroke="#0b0908" stroke-width="10">
+ <path d="M0 0H610L540 72 420 112 350 190 210 212 120 170 0 245Z" fill="url(#stone)"/>
+ <path d="M990 0H1600V310L1510 270 1440 210 1320 194 1250 116 1120 94Z" fill="url(#stone)"/>
+ <path d="M0 690L115 730 220 820 300 1000H0Z" fill="url(#stone)"/>
+ <path d="M1010 1000L1080 890 1190 830 1300 860 1400 790 1510 830 1600 770V1000Z" fill="url(#stone)"/>
+</g>
+<g fill="none" stroke="url(#gold)" stroke-linecap="round" filter="url(#glow)" opacity=".9">
+ <path stroke-width="5" d="M0 250C120 210 160 130 250 110S390 160 470 92 590 44 650 0"/>
+ <path stroke-width="3" d="M0 248C100 230 140 270 195 315S250 360 285 410M175 286L130 350 95 372M260 355L300 330 345 340"/>
+ <path stroke-width="4" d="M930 0C1000 80 1090 72 1150 125S1280 150 1360 210 1500 220 1600 300"/>
+ <path stroke-width="2.5" d="M1160 120L1120 190 1060 218M1320 165L1290 100 1250 65M1450 215L1480 290 1550 335"/>
+ <path stroke-width="4" d="M0 770C110 700 160 690 245 720S360 790 420 850"/>
+ <path stroke-width="2" d="M165 705L150 640 105 600M260 735L300 675 360 655"/>
+ <path stroke-width="5" d="M920 1000C970 900 1050 850 1110 820S1220 760 1270 690 1380 650 1450 590 1540 540 1600 520"/>
+ <path stroke-width="2.5" d="M1110 820L1070 760 1080 700M1260 700L1220 650 1225 600M1450 590L1480 650 1540 680"/>
+ <path stroke-width="2" d="M480 100L520 160 575 185M1125 820L1160 890 1210 920"/>
+</g>
+<g fill="none" stroke="#b7a17a" stroke-width="1.1" opacity=".26">
+ <path d="M20 60L150 110 210 80 280 125 340 100 410 155 500 130"/>
+ <path d="M1120 35L1190 85 1260 50 1330 105 1400 70 1480 125 1580 90"/>
+ <path d="M40 870L110 820 180 890 250 860 330 930"/>
+ <path d="M1110 960L1180 900 1260 950 1350 880 1450 920 1540 850"/>
+</g>
+<rect width="1600" height="1000" filter="url(#grain)" opacity=".22"/>
+</svg>
