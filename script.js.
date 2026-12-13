@@ -1,0 +1,32 @@
+
+// --------------------------------------------------
+// THE ATTENTION TRAP
+// JAVASCRIPT INTERACTIONS
+// --------------------------------------------------
+
+// Display a message when the website loads
+console.log("Welcome to THE ATTENTION TRAP!");
+
+// Select the exploration button
+const exploreButton = document.querySelector(".explore-button");
+
+// Add an interactive click event
+exploreButton.addEventListener("click", function() {
+    console.log("Let's explore the data!");
+});
+
+// Select all finding cards
+const findingCards = document.querySelectorAll(".finding-card");
+
+// Display a message when a finding card is clicked
+findingCards.forEach(function(card) {
+
+    card.addEventListener("click", function() {
+
+        const title = card.querySelector("h3").textContent;
+
+        alert("Exploring: " + title);
+
+    });
+
+});
