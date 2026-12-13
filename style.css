@@ -268,3 +268,9 @@ nav a.active{border-bottom:1px solid #aaa;padding-bottom:5px}
  .chart-filter{padding:9px 10px}
 }
 @media(prefers-reduced-motion:reduce){.chart-filter{transition:none}}
+
+/* VERSION 2.2 — subtle data motion and accessibility */
+.count-up{font-variant-numeric:tabular-nums;min-height:1.1em}
+.chart-card img:focus-visible,.chart-filter:focus-visible,nav a:focus-visible,.back-to-top:focus-visible,.modal-close:focus-visible{outline:2px solid #eee;outline-offset:4px}
+.chart-card img{cursor:zoom-in}
+@media(prefers-reduced-motion:reduce){.count-up{transition:none}}
