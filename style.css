@@ -276,8 +276,12 @@ nav a.active{border-bottom:1px solid #aaa;padding-bottom:5px}
 @media(prefers-reduced-motion:reduce){.count-up{transition:none}}
 
 /* VERSION 2.3 — black marble and restrained gold atmosphere */
-body{position:relative;isolation:isolate;background:#080808}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(5,5,5,.48),rgba(5,5,5,.58)),url("images/black-gold-marble.svg");background-position:center;background-size:cover;background-repeat:no-repeat;opacity:.78}
+html{background:#080808}
+body{position:relative;isolation:isolate;background:transparent;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(5,5,5,.28),rgba(5,5,5,.42)),url("images/black-gold-marble.svg");background-position:center center;background-size:cover;background-repeat:no-repeat;opacity:1}
+body>*{position:relative;z-index:1}
+header{position:sticky;top:0;z-index:10}
+.back-to-top{position:fixed;z-index:15}
 header{background:rgba(8,8,8,.82);border-bottom-color:rgba(190,150,78,.22)}
 .content-section{border-top-color:rgba(190,150,78,.18)}
 .finding-card,.chart-card,.stat-card,.dataset-details,.correlation-box{background:rgba(12,12,12,.86);border-color:rgba(180,145,86,.24);backdrop-filter:blur(5px)}
