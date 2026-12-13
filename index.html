@@ -54,7 +54,7 @@
 
     <!-- Findings Section -->
     <section id="findings" class="content-section">
-        <p class="section-label">02 / THE INVESTIGATION</p>
+        <p class="section-label">03 / THE INVESTIGATION</p>
         <h2>What Does the Data Reveal?</h2>
         <p>Our investigation uncovered interesting patterns in social media engagement.</p>
 
@@ -96,38 +96,46 @@
 
     <!-- Data Visualisations -->
     <section id="analysis" class="content-section">
-        <p class="section-label">03 / DATA VISUALISATIONS</p>
+        <p class="section-label">04 / DATA VISUALISATIONS</p>
         <h2>Inside the Attention Data</h2>
         <p>Seven visualisations exploring patterns in social media engagement.</p>
 
+        <div class="chart-tools"><span>EXPLORE CHARTS</span><button class="chart-filter active" type="button" data-filter="all">ALL</button><button class="chart-filter" type="button" data-filter="engagement">ENGAGEMENT</button><button class="chart-filter" type="button" data-filter="content">CONTENT</button><button class="chart-filter" type="button" data-filter="relationships">RELATIONSHIPS</button></div>
         <div class="chart-grid">
-            <div class="chart-card">
+            <div class="chart-card" data-category="engagement">
                 <h3>Platform Engagement</h3>
                 <img src="images/platform_engagement.png" alt="Platform engagement chart">
+            <p class="chart-description">Compare the median engagement rate across social media platforms.</p>
             </div>
-            <div class="chart-card">
+            <div class="chart-card" data-category="content">
                 <h3>Emotion Engagement</h3>
                 <img src="images/emotion_engagement.png" alt="Engagement by emotion chart">
+            <p class="chart-description">Explore how median engagement differs between emotion labels.</p>
             </div>
-            <div class="chart-card">
+            <div class="chart-card" data-category="engagement">
                 <h3>Engagement Over Time</h3>
                 <img src="images/engagement_over_time.png" alt="Engagement over time chart">
+            <p class="chart-description">Examine how engagement changes across the time periods represented in the dataset.</p>
             </div>
-            <div class="chart-card">
+            <div class="chart-card" data-category="relationships">
                 <h3>Likes vs Shares</h3>
                 <img src="images/likes_vs_shares.png" alt="Likes versus shares chart">
+            <p class="chart-description">Compare the distribution of likes and shares in the analysed posts.</p>
             </div>
-            <div class="chart-card">
+            <div class="chart-card" data-category="content">
                 <h3>Sentiment Distribution</h3>
                 <img src="images/sentiment_distribution.png" alt="Sentiment distribution chart">
+            <p class="chart-description">See how the dataset is distributed across sentiment labels.</p>
             </div>
-            <div class="chart-card">
+            <div class="chart-card" data-category="engagement">
                 <h3>Engagement by Day</h3>
                 <img src="images/engagement_by_day.png" alt="Engagement by day chart">
+            <p class="chart-description">Compare median engagement across days of the week.</p>
             </div>
-            <div class="chart-card">
+            <div class="chart-card" data-category="relationships">
                 <h3>Correlation Heatmap</h3>
                 <img src="images/correlation_heatmap.png" alt="Correlation heatmap">
+            <p class="chart-description">Review the strength and direction of relationships between numerical variables.</p>
             </div>
         </div>
     </section>
