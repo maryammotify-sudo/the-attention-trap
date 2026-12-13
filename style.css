@@ -1,193 +1,39 @@
 
-/* --------------------------------------------------
-   THE ATTENTION TRAP
-   DARK LUXURY WEBSITE DESIGN
--------------------------------------------------- */
-
-/* General Settings */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+/* Research Findings */
+.result {
+    font-size: 32px;
+    color: #d0d0d0;
+    font-weight: bold;
+    margin-bottom: 15px;
 }
 
-body {
-    background-color: #080808;
-    color: #f5f5f5;
-    font-family: Arial, sans-serif;
-}
-
-/* Navigation */
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 28px 8%;
-    border-bottom: 1px solid #292929;
-}
-
-header h2 {
-    font-size: 20px;
-    letter-spacing: 3px;
-}
-
-nav a {
-    color: #bdbdbd;
-    text-decoration: none;
-    margin-left: 25px;
-    font-size: 12px;
-    letter-spacing: 2px;
-}
-
-nav a:hover {
-    color: white;
-}
-
-/* Hero Section */
-.hero {
-    min-height: 85vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 40px 20px;
-}
-
-.subtitle,
-.section-label {
-    color: #999999;
-    font-size: 12px;
-    letter-spacing: 4px;
-    margin-bottom: 25px;
-}
-
-.hero h1 {
-    font-size: clamp(55px, 10vw, 115px);
-    line-height: 0.95;
-    letter-spacing: -4px;
-}
-
-.hero h1 span {
-    color: #999999;
-}
-
-.description {
-    color: #bdbdbd;
-    line-height: 1.8;
-    margin: 30px 0;
-    max-width: 500px;
-}
-
-.explore-button {
-    color: white;
-    text-decoration: none;
-    border: 1px solid #888888;
-    padding: 16px 28px;
-    font-size: 11px;
-    letter-spacing: 2px;
-    transition: 0.3s;
-}
-
-.explore-button:hover {
-    background-color: white;
-    color: black;
-}
-
-/* Content Sections */
-.content-section {
-    padding: 100px 10%;
-    border-top: 1px solid #292929;
-}
-
-.content-section h2 {
-    font-size: 42px;
-    margin-bottom: 25px;
-}
-
-.content-section > p:not(.section-label) {
-    color: #aaaaaa;
-    line-height: 1.9;
-    max-width: 650px;
-}
-
-/* Finding Cards */
-.finding-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+.correlation-box {
     margin-top: 45px;
+    padding: 35px;
+    border: 1px solid #444444;
+    background-color: #101010;
 }
 
-.finding-card {
-    border: 1px solid #333333;
-    padding: 35px 25px;
-    background-color: #111111;
-    transition: 0.3s;
-}
-
-.finding-card:hover {
-    border-color: #999999;
-    transform: translateY(-5px);
-}
-
-.finding-card h3 {
+.correlation-box h3 {
     letter-spacing: 3px;
     margin-bottom: 20px;
 }
 
-.finding-card p {
-    color: #aaaaaa;
-    line-height: 1.7;
-    font-size: 14px;
+.correlation-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 0;
+    border-bottom: 1px solid #333333;
+    color: #bbbbbb;
 }
 
-/* Chart Area */
-.chart-placeholder {
-    border: 1px dashed #555555;
-    padding: 65px 20px;
-    margin-top: 35px;
-    text-align: center;
-    color: #888888;
-    letter-spacing: 3px;
+.correlation-item strong {
+    color: #ffffff;
 }
 
-/* Footer */
-footer {
-    text-align: center;
-    padding: 55px 20px;
-    border-top: 1px solid #292929;
-}
-
-footer h2 {
-    letter-spacing: 3px;
-    margin-bottom: 15px;
-}
-
-footer p {
+.note {
     color: #888888;
     font-size: 12px;
-    margin: 12px;
-}
-
-/* Mobile Responsive Design */
-@media (max-width: 700px) {
-
-    header {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    nav a {
-        margin: 0 7px;
-    }
-
-    .finding-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .content-section h2 {
-        font-size: 32px;
-    }
+    margin-top: 25px;
+    line-height: 1.7;
 }
